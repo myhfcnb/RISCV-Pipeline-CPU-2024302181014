@@ -1,0 +1,37 @@
+# Vivado 整个工程编译产物目录 - 不需要提交
+vivado_project/
+
+# 其他可能的 Vivado 缓存
+*.cache/
+*.runs/
+*.hw/
+*.sim/
+*.ip_user_files/
+*.lpr
+*.jou
+*.log
+*.str
+*.backup.*
+.Xil/
+
+# 编译产物
+*.bit
+*.ltx
+*.dcp
+*.rpt
+*.pb
+
+# ModelSim
+work/
+transcript
+*.wlf
+*.mpf
+*.cr.mti
+*.out
+
+# 临时文件
+*.bak
+*~
+*.swp
+.DS_Store
+Thumbs.db
